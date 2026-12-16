@@ -742,6 +742,16 @@ export default function LandingPage({ onGetStarted, isPreview = false }: Props) 
               </div>
             </div>
           </div>
+          <div className="mt-6 rounded-3xl overflow-hidden border border-slate-800 shadow-lg shadow-blue-900/20">
+            <img
+              src={`${import.meta.env.BASE_URL}image4.jpg`}
+              alt="Ventory founder at a campaign event in North Carolina"
+              className="w-full h-auto object-cover"
+              loading="lazy"
+              width="724"
+              height="544"
+            />
+          </div>
         </Section>
       </section>
 
