@@ -742,16 +742,31 @@ export default function LandingPage({ onGetStarted, isPreview = false }: Props) 
               </div>
             </div>
           </div>
-          <div className="mt-6 rounded-3xl overflow-hidden border border-slate-800 shadow-lg shadow-blue-900/20">
+          <figure className="mt-6 bg-[#0d1524] rounded-3xl overflow-hidden border border-slate-800 shadow-lg shadow-blue-900/20">
             <img
               src={`${import.meta.env.BASE_URL}image4.jpg`}
-              alt="Ventory founder at a campaign event in North Carolina"
+              alt="Bernard E Zandonda at an event in North Carolina"
               className="w-full h-auto object-cover"
               loading="lazy"
               width="724"
               height="544"
             />
-          </div>
+            <figcaption className="p-8 text-center sm:text-left">
+              <div className="flex flex-col sm:flex-row sm:items-center gap-2 mb-4">
+                <h3 className="text-white font-bold text-lg">Bernard E Zandonda</h3>
+                <span className="inline-flex items-center self-center sm:self-auto bg-[#1a56db]/15 border border-[#1a56db]/25 text-blue-400 text-xs font-semibold px-2.5 py-0.5 rounded-full">
+                  Software Engineer
+                </span>
+              </div>
+              <div className="space-y-3 text-slate-400 text-sm leading-relaxed">
+                <p>Bernard is a Zimbabwean-born software engineer and technology entrepreneur with professional experience in enterprise application development and financial technology in the United States.</p>
+                <p>Raised in a rural Zimbabwean community with limited access to electricity, running water and technology, Bernard earned a full scholarship to pursue higher education in the United States. He graduated summa cum laude from Saint Augustine’s University with a Bachelor of Science in Computer Information Systems, achieving a 3.96 GPA.</p>
+                <p>His professional journey includes experience at Siemens Brightly, Lenovo, Credit Suisse and UBS, where he advanced to Authorized Officer, developing enterprise-grade applications within a highly regulated financial services environment. He also holds CompTIA Security+ and Google Cybersecurity credentials.</p>
+                <p>Beyond his corporate career, Bernard has co-developed mobile applications published on the Apple App Store and contributed to technology mentorship initiatives through GitHub.</p>
+                <p>Deeply connected to his African roots, Bernard is passionate about leveraging his international experience to develop secure, scalable and accessible digital solutions that address real-world challenges across Africa. His journey reflects resilience, innovation and a commitment to using technology as a catalyst for economic growth and social transformation.</p>
+              </div>
+            </figcaption>
+          </figure>
         </Section>
       </section>
 
